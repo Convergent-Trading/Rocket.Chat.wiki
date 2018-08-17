@@ -16,5 +16,24 @@ Our Production Environment can be diagramed as follows:
 
 ### s3 Cors Configuration:
 
-Cors config for production will only allow requests from the https://chat.convergenttrading.com origin.   This is best security practice for s3 assets storage.   
+Cors config for production will only allow requests from the https://chat.convergenttrading.com origin.   This is best security practice for s3 assets storage.   Here is our cors config (json used to apply via aws cli)
 
+`{
+    "CORSRules": [
+        {
+            "AllowedHeaders": [
+                "*"
+            ],
+            "MaxAgeSeconds": 3000, 
+            "AllowedMethods": [
+                "GET", 
+                "PUT", 
+                "POST", 
+                "DELETE"
+            ], 
+            "AllowedOrigins": [
+                "https://chat.convergenttrading.com"
+            ]
+        }
+    ]
+}`
