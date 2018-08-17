@@ -11,3 +11,8 @@ System Failure and System Overload Notification Policy:
 
  *notifications will go to jamesbarlo@gmail.com and james@convergenttrading.com
  **this policy applies to all instances: production 1, production 2, staging, and rancher-server
+
+s3 Cors Configuration:
+
+Cors config for production will only allow requests from the https://chat.convergenttrading.com origin.   This is best security practice for s3 assets storage.   
+
